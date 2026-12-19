@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Diamond — Discord-сообщество</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f8fb;--card:#fff;--text:#0f1b26;--muted:#53667a;--accent:#0aa5c9;--accent2:#6b5bff;--line:#d8e4ee;--warn:#d6336c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1119;--card:#111c28;--text:#e8f1f8;--muted:#8fa4b8;--accent:#3fd8ff;--accent2:#8f84ff;--line:#1e2e3f;--warn:#ff6b9a}}
+:root[data-theme="dark"]{--bg:#0a1119;--card:#111c28;--text:#e8f1f8;--muted:#8fa4b8;--accent:#3fd8ff;--accent2:#8f84ff;--line:#1e2e3f;--warn:#ff6b9a}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:72px 0 56px;background:radial-gradient(ellipse at top,color-mix(in srgb,var(--accent) 22%,transparent),transparent 65%)}
+.gem{font-size:64px;line-height:1;filter:drop-shadow(0 0 18px var(--accent))}
+h1{font-size:clamp(40px,8vw,68px);margin:8px 0;letter-spacing:.04em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:18px}
+.btn{display:inline-block;padding:14px 32px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-weight:700;text-decoration:none;font-size:17px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:99px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+section{padding:36px 0}
+h2{font-size:28px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+ol.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700}
+.rule{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.rule h3{margin:0 0 6px;font-size:17px}
+.rule ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.pun{display:inline-block;margin-top:6px;color:var(--warn);font-weight:600;font-size:14px}
+.cta{text-align:center}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 0 40px}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="gem">💎</div>
+<h1>Diamond</h1>
+<p>Дружное Discord-сообщество, где можно общаться, находить друзей и проводить время с комфортом. Уважение, порядок и хорошее настроение.</p>
+<a class="btn" href="https://discord.gg/SvYF65M99" target="_blank" rel="noopener">Присоединиться к серверу</a>
+<nav><a href="#about">О проекте</a><a href="#requirements">Требования</a><a href="#newbie">Новичкам</a><a href="#rules">Правила</a></nav>
+</div>
+</header>
+
+<main class="wrap">
+<section id="about">
+<h2>О проекте</h2>
+<div class="grid">
+<div class="card"><h3>💬 Живое общение</h3><p>Активный чат, в котором всегда есть с кем поговорить и обсудить интересное.</p></div>
+<div class="card"><h3>🛡️ Справедливая модерация</h3><p>Чёткие правила и понятные наказания: все знают, что можно, а что нельзя.</p></div>
+<div class="card"><h3>🤝 Дружная атмосфера</h3><p>Мы ценим уважение к участникам и не терпим конфликтов на пустом месте.</p></div>
+</div>
+</section>
+
+<section id="requirements">
+<h2>Требования к участникам</h2>
+<div class="card">
+<ul style="margin:0;padding-left:20px;color:var(--muted)">
+<li>Возраст 12+</li>
+<li>Аккаунт в Discord</li>
+<li>Ознакомление с правилами сервера и их соблюдение</li>
+<li>Уважительное отношение к другим участникам и модерации</li>
+<li>Отсутствие спама, рекламы и 18+ контента</li>
+<li>Хорошее настроение 🙂</li>
+</ul>
+</div>
+</section>
+
+<section id="newbie">
+<h2>Правила для ознакомления впервые</h2>
+<ol class="steps">
+<li><div><strong>Перейдите на сервер.</strong><br><span style="color:var(--muted)">Нажмите кнопку «Присоединиться» и примите приглашение в Discord.</span></div></li>
+<li><div><strong>Прочитайте правила.</strong><br><span style="color:var(--muted)">Они ниже на этой странице и в канале с правилами на сервере. Незнание правил от наказания не освобождает.</span></div></li>
+<li><div><strong>Представьтесь и поздоровайтесь.</strong><br><span style="color:var(--muted)">Напишите в чат, откуда вы и что вас интересует.</span></div></li>
+<li><div><strong>Общайтесь и не нарушайте.</strong><br><span style="color:var(--muted)">Если что-то непонятно или возник спор, обратитесь к модерации проекта.</span></div></li>
+</ol>
+</section>
+
+<section id="rules">
+<h2>Правила сервера</h2>
+
+<div class="rule"><h3>1. Обсуждение политики</h3><span class="pun">Наказание: 2 часа, при повторении 4 часа</span></div>
+
+<div class="rule"><h3>2. Не оскорблять родных и участников проекта, а также модерацию</h3>
+<ul>
+<li>Оскорбление родных: мут от 1 часа до 1 часа 30 минут</li>
+<li>Оскорбление участников проекта: мут от 45 минут до 1 часа</li>
+<li>Оскорбление модерации проекта: расстрел ☠ — мут от 3 до 5 часов</li>
+</ul></div>
+
+<div class="rule"><h3>3. Не делать 18+ контент</h3><span class="pun">Наказание: тайм-аут 1 час</span></div>
+
+<div class="rule"><h3>4. Не создавать конфликты просто так</h3>
+<ul><li>Мут человеку, который начал конфликт, на 35 минут; если другой человек будет продолжать, ему тоже мут</li></ul></div>
+
+<div class="rule"><h3>5. Спам</h3>
+<ul><li>От 3 одинаковых сообщений: мут 30 минут, при повторном нарушении 1 час</li></ul></div>
+
+<div class="rule"><h3>6. Реклама других серверов без разрешения модерации проекта</h3><span class="pun">Наказание: мут 1 час</span></div>
+</section>
+
+<section class="cta">
+<div class="card">
+<h2>Готовы присоединиться?</h2>
+<p style="color:var(--muted);margin:0 0 18px">Заходите в Diamond и становитесь частью сообщества.</p>
+<a class="btn" href="https://discord.gg/SvYF65M99" target="_blank" rel="noopener">Войти в Discord</a>
+</div>
+</section>
+</main>
+
+<footer>© Diamond · Discord-проект</footer>
+</body>
+</html>
